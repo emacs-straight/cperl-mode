@@ -1,0 +1,2 @@
+;; Generated package description from cperl-mode.el  -*- no-byte-compile: t; lexical-binding:t -*-
+(define-package "cperl-mode" "32.0.50.0.20260825.0" "Perl code editing commands" '((emacs "26.1")) :commit "c32955a0e937a9a4f05119285e6ef2a61399012e" :authors '(("Ilya Zakharevich" . "ilyaz@cpan.org") ("Jonathan Rockway" . "jon@jrock.us")) :maintainer '(nil . "emacs-devel@gnu.org") :keywords '("languages") :url "https://github.com/HaraldJoerg/cperl-mode/issues/32")
